@@ -4,8 +4,8 @@ const FAVOURITES_KEY = "refreshers-2027-map-favourites-v1";
 const DATA_URL = "map-data.json";
 const DEFAULT_DATA_UPDATED_AT = "2026-12-15T00:00:00Z";
 const DEFAULT_MAZEMAP_URL = "https://use.mazemap.com/#v=1&config=lancaster&campusid=341&zlevel=1&center=-2.785104,54.012358&zoom=17.5";
-const CANVAS = { width: 1600, height: 1600 * 1507 / 2048 };
-const NATIVE_ZOOM = 2048 / CANVAS.width;
+const CANVAS = { width: 1600, height: 1600 * 4072 / 5532 };
+const FOCUS_ZOOM = 1.28;
 const STALLS_PER_PAGE = 25;
 const TABLE_GRID_STEP = 0.5;
 const MOBILE_QUERY = "(max-width: 720px)";
@@ -532,7 +532,7 @@ function applyUrlState() {
   if (stall) {
     selectedStallId = stall.id;
     selectedTableId = stall.tableId;
-    if (stall.tableId && zoom < NATIVE_ZOOM) zoom = NATIVE_ZOOM;
+    if (stall.tableId && zoom < FOCUS_ZOOM) zoom = FOCUS_ZOOM;
   }
   applyingUrlState = false;
 }
@@ -777,7 +777,7 @@ function formatUpdatedAt(value) {
 }
 
 function getInitialZoom() {
-  return Math.max(0.6, Math.min(NATIVE_ZOOM, els.mapViewport.clientWidth / 570, els.mapViewport.clientHeight / 430));
+  return Math.max(0.6, Math.min(FOCUS_ZOOM, els.mapViewport.clientWidth / 570, els.mapViewport.clientHeight / 430));
 }
 
 function getStallHomePoint() {
@@ -1638,7 +1638,7 @@ function selectStall(stallId) {
   selectedAnnotationId = "";
   hoverTableId = "";
   hoverPreviewTableId = "";
-  if (stall.tableId && zoom < NATIVE_ZOOM) zoom = NATIVE_ZOOM;
+  if (stall.tableId && zoom < FOCUS_ZOOM) zoom = FOCUS_ZOOM;
   replaceShareUrl({ stall: stall.id, keepDay: true });
   render();
   const table = tableForStall(stall);

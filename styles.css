@@ -594,7 +594,7 @@ textarea {
 .mazemap-canvas {
   position: relative;
   width: 1600px;
-  height: 1177.34375px;
+  height: 1177.72957px;
   margin-inline: auto;
   overflow: visible;
   background: var(--page-bg);
@@ -606,7 +606,7 @@ textarea {
   left: 0;
   top: 0;
   width: 1600px;
-  height: 1177.34375px;
+  height: 1177.72957px;
   transform-origin: top left;
 }
 
