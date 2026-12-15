@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ReFreshers Map</title>
+    <link rel="stylesheet" href="styles.css?v=rf27profiles">
+  </head>
+  <body data-initial-mode="visitor">
+    <header class="app-header">
+      <div>
+        <h1 class="brand-title">
+          <img class="brand-title-image" src="assets/ReFreshers.webp" alt="ReFreshers 2027">
+          <span class="sr-only">ReFreshers Map</span>
+        </h1>
+      </div>
+      <div id="daySwitcher" class="day-switcher" aria-label="Event date"></div>
+    </header>
+
+    <main class="app-shell">
+      <section class="map-stage" aria-label="Interactive ReFreshers map">
+        <div class="toolbar">
+          <label class="search-box">
+            <span>Search</span>
+            <input id="searchInput" type="search" placeholder="Stall, table, category, location">
+          </label>
+          <div class="category-picker" title="Filter by category">
+            <button id="categoryFilterButton" class="category-filter-button" type="button" aria-haspopup="listbox" aria-expanded="false">
+              <span class="category-filter-icon" aria-hidden="true"></span>
+              <span id="categoryFilterLabel">All categories</span>
+            </button>
+            <div id="categoryFilterMenu" class="category-filter-menu hidden" role="listbox" aria-label="Filter by category"></div>
+            <select id="categoryFilter" class="native-category-filter" aria-label="Filter by category" tabindex="-1"></select>
+          </div>
+          <button id="clearSearch" class="toolbar-action" type="button" title="Clear search">
+            <span class="button-icon" aria-hidden="true">×</span>
+            <span class="button-label">Clear</span>
+          </button>
+          <button id="openDirectory" class="toolbar-action" type="button" title="Stall list">
+            <span class="button-icon" aria-hidden="true">☰</span>
+            <span class="button-label">Stall list</span>
+          </button>
+          <button id="favouritesFilter" class="toolbar-action" type="button" title="Show favourite stalls" aria-pressed="false">
+            <span class="button-icon" aria-hidden="true">★</span>
+            <span class="button-label">Favourites</span>
+          </button>
+          <button id="unassignedFilter" class="toolbar-action builder-only hidden" type="button" title="Show unassigned tables and stalls">
+            <span class="button-icon" aria-hidden="true">!</span>
+            <span class="button-label">Unassigned</span>
+          </button>
+          <button id="openBuilderTools" class="builder-only hidden" type="button">
+            <span class="button-icon" aria-hidden="true">＋</span>
+            <span class="button-label">Builder tools</span>
+          </button>
+        </div>
+        <div class="map-viewport" id="mapViewport">
+          <div class="fair-context" aria-live="polite">
+            <span id="fairContextLabel">Viewing ReFreshers</span>
+            <span class="version-meta">
+              <span id="lastUpdated">Updated recently</span>
+              <span id="versionStatus" class="version-status hidden">Local draft</span>
+            </span>
+          </div>
+          <div class="mazemap-canvas" id="mapCanvas" aria-label="ReFreshers map with stall table overlay">
+            <img id="mapImage" width="2048" height="1507" fetchpriority="high" class="map-image-layer" src="assets/map.webp?v=rf27profiles" alt="" draggable="false">
+            <div class="zoom-surface" id="zoomSurface">
+              <div id="annotationLayer" class="annotation-layer" aria-label="Fair guidance overlay"></div>
+              <div id="tableLayer" class="table-layer" aria-live="polite"></div>
+              <article id="stallInfoCard" class="stall-info-card hidden" aria-live="polite"></article>
+            </div>
+          </div>
+        </div>
+
+        <div class="zoom-controls" role="group" aria-label="Zoom controls">
+          <button id="zoomOut" type="button" aria-label="Zoom out">-</button>
+          <output id="zoomLevel" aria-live="polite">100%</output>
+          <button id="zoomIn" type="button" aria-label="Zoom in">+</button>
+        </div>
+      </section>
+
+      <aside id="sidePanel" class="side-panel" aria-label="Map panels">
+        <section class="results-panel" aria-labelledby="resultsTitle">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Stall List</p>
+              <h2 id="resultsTitle">Stalls</h2>
+            </div>
+            <div class="panel-heading-actions">
+              <span id="resultCount" class="count-pill">0</span>
+              <button id="closeDirectory" class="panel-close" type="button" aria-label="Close stall list">x</button>
+            </div>
+          </div>
+          <div id="stallList" class="stall-list"></div>
+          <div class="pagination-bar" aria-label="Stall pages">
+            <button id="prevStallPage" type="button">Previous</button>
+            <span id="stallPageStatus">Page 1</span>
+            <button id="nextStallPage" type="button">Next</button>
+          </div>
+        </section>
+
+        <section id="builderPanel" class="builder-panel hidden" aria-labelledby="builderTitle">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Builder</p>
+              <h2 id="builderTitle">Place tables</h2>
+            </div>
+            <button id="closeBuilderTools" class="panel-close" type="button" aria-label="Close builder tools">x</button>
+          </div>
+
+          <details class="builder-section" open>
+            <summary>Tables</summary>
+            <form id="tableForm" class="builder-form">
+              <input type="hidden" id="tableId">
+              <label>
+                Table number
+                <input id="tableNumber" required placeholder="GH-01">
+              </label>
+              <label>
+                Location note
+                <input id="tableLocation" placeholder="Great Hall, north aisle">
+              </label>
+              <p class="hint" id="tableHint">Select a table or add a new one, then click the map overlay to place it.</p>
+              <div class="form-actions">
+                <button id="saveTable" type="submit">Save table</button>
+                <button id="newTable" type="button">New table</button>
+                <button id="deleteTable" type="button" class="danger">Delete</button>
+              </div>
+            </form>
+          </details>
+
+          <details class="builder-section" open>
+            <summary>Stalls</summary>
+            <form id="stallForm" class="builder-form">
+              <input type="hidden" id="stallId">
+              <label>
+                Stall name
+                <input id="stallName" required placeholder="Film Society">
+              </label>
+              <div class="field-row">
+                <label>
+                  Category
+                  <input id="stallCategory" list="categoryOptions" placeholder="Society">
+                  <datalist id="categoryOptions"></datalist>
+                </label>
+                <label>
+                  Table
+                  <select id="stallTable"></select>
+                </label>
+              </div>
+              <label>
+                Featured
+                <select id="stallFeatured">
+                  <option value="false">No</option>
+                  <option value="true">Yes</option>
+                </select>
+              </label>
+              <p class="edit-status" id="editStatus" aria-live="polite">Adding a new stall</p>
+              <div class="form-actions">
+                <button id="saveStall" type="submit">Save stall</button>
+                <button id="newStall" type="button">New stall</button>
+                <button id="deleteStall" type="button" class="danger">Delete</button>
+              </div>
+            </form>
+          </details>
+
+          <details class="builder-section">
+            <summary>Map data</summary>
+            <section class="data-panel">
+              <div class="data-actions">
+                <button id="exportData" type="button">Export JSON</button>
+                <label class="import-button">
+                  Import JSON
+                  <input id="importData" type="file" accept="application/json">
+                </label>
+              </div>
+            </section>
+          </details>
+        </section>
+      </aside>
+    </main>
+
+    <dialog id="exportDialog">
+      <form method="dialog">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Export</p>
+            <h2>Map data</h2>
+          </div>
+          <button type="submit" aria-label="Close">x</button>
+        </div>
+        <textarea id="exportText" rows="12" readonly></textarea>
+        <p class="hint">Import this JSON later to restore map dots, guide shapes and stall assignments.</p>
+      </form>
+    </dialog>
+
+    <script src="app.js?v=rf27profiles"></script>
+  </body>
+</html>

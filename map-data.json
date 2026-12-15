@@ -1,0 +1,1714 @@
+{
+  "version": 3,
+  "updatedAt": "2026-12-15T00:00:00Z",
+  "publishedAt": "2026-12-15T00:00:00Z",
+  "mazeMapUrl": "https://use.mazemap.com/#v=1&config=lancaster&campusid=341&zlevel=1&center=-2.785104,54.012358&zoom=17.5",
+  "categories": [
+    {
+      "name": "Commercial",
+      "color": "#f393c7"
+    },
+    {
+      "name": "Find Your Cause",
+      "color": "#ea4e57"
+    },
+    {
+      "name": "Find Your Community",
+      "color": "#8da682"
+    },
+    {
+      "name": "Find Your Creative Side",
+      "color": "#7e2f5b"
+    },
+    {
+      "name": "Find Your Future",
+      "color": "#3db2b6"
+    },
+    {
+      "name": "Find Your Passion",
+      "color": "#126170"
+    },
+    {
+      "name": "Find Your Team",
+      "color": "#ef9468"
+    },
+    {
+      "name": "LUSU",
+      "color": "#905bbd"
+    },
+    {
+      "name": "Uncategorised",
+      "color": "#5b6170"
+    },
+    {
+      "name": "University",
+      "color": "#b5121b"
+    }
+  ],
+  "tables": [
+    {
+      "id": "gh-01",
+      "number": "GH-01",
+      "x": 39,
+      "y": 58.22,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-02",
+      "number": "GH-02",
+      "x": 40,
+      "y": 58.22,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-03",
+      "number": "GH-03",
+      "x": 41,
+      "y": 58.22,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-04",
+      "number": "GH-04",
+      "x": 44,
+      "y": 58.22,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-05",
+      "number": "GH-05",
+      "x": 45,
+      "y": 58.22,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-06",
+      "number": "GH-06",
+      "x": 46,
+      "y": 58.22,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-07",
+      "number": "GH-07",
+      "x": 46.9,
+      "y": 57.8,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-08",
+      "number": "GH-08",
+      "x": 46.9,
+      "y": 56.1,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-09",
+      "number": "GH-09",
+      "x": 46.9,
+      "y": 54.4,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-10",
+      "number": "GH-10",
+      "x": 46.9,
+      "y": 52.7,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-11",
+      "number": "GH-11",
+      "x": 46.9,
+      "y": 51,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-12",
+      "number": "GH-12",
+      "x": 46.9,
+      "y": 47.4,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-13",
+      "number": "GH-13",
+      "x": 46.9,
+      "y": 45.9,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-14",
+      "number": "GH-14",
+      "x": 46.9,
+      "y": 44.4,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-15",
+      "number": "GH-15",
+      "x": 46.5,
+      "y": 43.2,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-16",
+      "number": "GH-16",
+      "x": 45.5,
+      "y": 42.1,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-17",
+      "number": "GH-17",
+      "x": 44.5,
+      "y": 42.1,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-18",
+      "number": "GH-18",
+      "x": 43.5,
+      "y": 42.1,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-19",
+      "number": "GH-19",
+      "x": 42.5,
+      "y": 42.1,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-20",
+      "number": "GH-20",
+      "x": 41.5,
+      "y": 42.1,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-21",
+      "number": "GH-21",
+      "x": 40.5,
+      "y": 42.1,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-22",
+      "number": "GH-22",
+      "x": 39.5,
+      "y": 42.1,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-23",
+      "number": "GH-23",
+      "x": 38.5,
+      "y": 43.2,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-24",
+      "number": "GH-24",
+      "x": 38,
+      "y": 47.4,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-25",
+      "number": "GH-25",
+      "x": 38,
+      "y": 48.9,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-26",
+      "number": "GH-26",
+      "x": 38,
+      "y": 50.4,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-27",
+      "number": "GH-27",
+      "x": 38,
+      "y": 51.9,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-28",
+      "number": "GH-28",
+      "x": 38,
+      "y": 53.4,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-29",
+      "number": "GH-29",
+      "x": 38,
+      "y": 54.9,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-30",
+      "number": "GH-30",
+      "x": 38,
+      "y": 56.4,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-31",
+      "number": "GH-31",
+      "x": 38,
+      "y": 57.9,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-32",
+      "number": "GH-32",
+      "x": 39.5,
+      "y": 55.2358,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-33",
+      "number": "GH-33",
+      "x": 39.5,
+      "y": 53.9568,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-34",
+      "number": "GH-34",
+      "x": 39.5,
+      "y": 52.6778,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-35",
+      "number": "GH-35",
+      "x": 39.5,
+      "y": 51.3988,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-36",
+      "number": "GH-36",
+      "x": 39.5,
+      "y": 50.1198,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-37",
+      "number": "GH-37",
+      "x": 39.5,
+      "y": 48.8409,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-38",
+      "number": "GH-38",
+      "x": 39.5,
+      "y": 47.5619,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-39",
+      "number": "GH-39",
+      "x": 39.5,
+      "y": 46.2829,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-40",
+      "number": "GH-40",
+      "x": 39.5,
+      "y": 44.6,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-41",
+      "number": "GH-41",
+      "x": 41,
+      "y": 44.6,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-42",
+      "number": "GH-42",
+      "x": 41.5,
+      "y": 46.2829,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-43",
+      "number": "GH-43",
+      "x": 41.5,
+      "y": 47.5619,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-44",
+      "number": "GH-44",
+      "x": 41.5,
+      "y": 48.8409,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-45",
+      "number": "GH-45",
+      "x": 38,
+      "y": 44.4,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-46",
+      "number": "GH-46",
+      "x": 41.5,
+      "y": 50.1198,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-47",
+      "number": "GH-47",
+      "x": 41.5,
+      "y": 51.3988,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-48",
+      "number": "GH-48",
+      "x": 41.5,
+      "y": 52.6778,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-49",
+      "number": "GH-49",
+      "x": 41.5,
+      "y": 53.9568,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-50",
+      "number": "GH-50",
+      "x": 41.5,
+      "y": 55.2358,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-51",
+      "number": "GH-51",
+      "x": 41.5,
+      "y": 56.9,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-52",
+      "number": "GH-52",
+      "x": 40,
+      "y": 56.9,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-53",
+      "number": "GH-53",
+      "x": 43.5,
+      "y": 55.2358,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-54",
+      "number": "GH-54",
+      "x": 43.5,
+      "y": 53.9568,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-55",
+      "number": "GH-55",
+      "x": 43.5,
+      "y": 52.6778,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-56",
+      "number": "GH-56",
+      "x": 43.5,
+      "y": 51.3988,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-57",
+      "number": "GH-57",
+      "x": 43.5,
+      "y": 50.1198,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-58",
+      "number": "GH-58",
+      "x": 43.5,
+      "y": 48.8409,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-59",
+      "number": "GH-59",
+      "x": 43.5,
+      "y": 47.5619,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-60",
+      "number": "GH-60",
+      "x": 43.5,
+      "y": 46.2829,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-61",
+      "number": "GH-61",
+      "x": 44,
+      "y": 44.6,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-62",
+      "number": "GH-62",
+      "x": 45,
+      "y": 45.4303,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-63",
+      "number": "GH-63",
+      "x": 45.5,
+      "y": 46.2829,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-64",
+      "number": "GH-64",
+      "x": 45.5,
+      "y": 47.5619,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-65",
+      "number": "GH-65",
+      "x": 45.5,
+      "y": 48.8409,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-66",
+      "number": "GH-66",
+      "x": 45.5,
+      "y": 50.1198,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-67",
+      "number": "GH-67",
+      "x": 45.5,
+      "y": 51.3988,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-68",
+      "number": "GH-68",
+      "x": 45.5,
+      "y": 52.6778,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-69",
+      "number": "GH-69",
+      "x": 45.5,
+      "y": 53.9568,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-70",
+      "number": "GH-70",
+      "x": 45.5,
+      "y": 55.2358,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-71",
+      "number": "GH-71",
+      "x": 45,
+      "y": 56.9,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-72",
+      "number": "GH-72",
+      "x": 43.5,
+      "y": 56.9,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-73",
+      "number": "GH-73",
+      "x": 38,
+      "y": 45.9,
+      "location": "Great Hall"
+    },
+    {
+      "id": "gh-74",
+      "number": "GH-74",
+      "x": 42.5,
+      "y": 39.888,
+      "location": "Great Hall"
+    },
+    {
+      "id": "nt-01",
+      "number": "NT-01",
+      "x": 51.5,
+      "y": 61.7,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-02",
+      "number": "NT-02",
+      "x": 51.5,
+      "y": 60,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-03",
+      "number": "NT-03",
+      "x": 51.5,
+      "y": 58.3,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-04",
+      "number": "NT-04",
+      "x": 51.5,
+      "y": 56.6,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-05",
+      "number": "NT-05",
+      "x": 51.6,
+      "y": 55.3,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-06",
+      "number": "NT-06",
+      "x": 52.72,
+      "y": 55.3,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-07",
+      "number": "NT-07",
+      "x": 53.84,
+      "y": 55.3,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-08",
+      "number": "NT-08",
+      "x": 54.96,
+      "y": 55.3,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-09",
+      "number": "NT-09",
+      "x": 56.08,
+      "y": 55.3,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-10",
+      "number": "NT-10",
+      "x": 57.2,
+      "y": 55.3,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-11",
+      "number": "NT-11",
+      "x": 58.32,
+      "y": 55.3,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-12",
+      "number": "NT-12",
+      "x": 59.44,
+      "y": 55.3,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-13",
+      "number": "NT-13",
+      "x": 60.56,
+      "y": 55.3,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-14",
+      "number": "NT-14",
+      "x": 60.6,
+      "y": 56.8,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-15",
+      "number": "NT-15",
+      "x": 60.6,
+      "y": 58.35,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-16",
+      "number": "NT-16",
+      "x": 60.6,
+      "y": 59.9,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-17",
+      "number": "NT-17",
+      "x": 60.6,
+      "y": 61.45,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-18",
+      "number": "NT-18",
+      "x": 60.5,
+      "y": 63,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-19",
+      "number": "NT-19",
+      "x": 59.5,
+      "y": 63,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-20",
+      "number": "NT-20",
+      "x": 58.5,
+      "y": 63,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-21",
+      "number": "NT-21",
+      "x": 57.5,
+      "y": 63,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-22",
+      "number": "NT-22",
+      "x": 56.5,
+      "y": 63,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-23",
+      "number": "NT-23",
+      "x": 55.5,
+      "y": 63,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-24",
+      "number": "NT-24",
+      "x": 53.5,
+      "y": 63,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-25",
+      "number": "NT-25",
+      "x": 52.5,
+      "y": 63,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "nt-26",
+      "number": "NT-26",
+      "x": 54.5,
+      "y": 63,
+      "location": "Nuffield Theatre"
+    },
+    {
+      "id": "uf-01",
+      "number": "UF-01",
+      "x": 46.5,
+      "y": 62,
+      "location": "Upper Foyer"
+    },
+    {
+      "id": "uf-02",
+      "number": "UF-02",
+      "x": 47,
+      "y": 63.7623,
+      "location": "Upper Foyer"
+    },
+    {
+      "id": "uf-03",
+      "number": "UF-03",
+      "x": 50,
+      "y": 67.1729,
+      "location": "Upper Foyer"
+    },
+    {
+      "id": "uf-04",
+      "number": "UF-04",
+      "x": 51,
+      "y": 67.1729,
+      "location": "Upper Foyer"
+    },
+    {
+      "id": "lf-01",
+      "number": "LF-01",
+      "x": 43.5,
+      "y": 66.5,
+      "location": "Lower Foyer"
+    },
+    {
+      "id": "lf-02",
+      "number": "LF-02",
+      "x": 42.3,
+      "y": 64.5,
+      "location": "Lower Foyer"
+    },
+    {
+      "id": "lf-03",
+      "number": "LF-03",
+      "x": 43,
+      "y": 62,
+      "location": "Lower Foyer"
+    },
+    {
+      "id": "lf-04",
+      "number": "LF-04",
+      "x": 44,
+      "y": 63,
+      "location": "Lower Foyer"
+    },
+    {
+      "id": "lf-05",
+      "number": "LF-05",
+      "x": 43.5,
+      "y": 62.5,
+      "location": "Lower Foyer"
+    },
+    {
+      "id": "lf-06",
+      "number": "LF-06",
+      "x": 41,
+      "y": 66.5,
+      "location": "Lower Foyer"
+    },
+    {
+      "id": "lf-07",
+      "number": "LF-07",
+      "x": 45.5,
+      "y": 68.4519,
+      "location": "Lower Foyer"
+    },
+    {
+      "id": "nf-26",
+      "number": "NF-26",
+      "x": 56,
+      "y": 59.0727,
+      "location": "Nuffield Theatre"
+    }
+  ],
+  "fairDays": [
+    {
+      "id": "refreshers",
+      "stalls": [
+        {
+          "id": "musical-theatre",
+          "name": "Musical Theatre",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-15",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lumtsoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15347"
+        },
+        {
+          "id": "theatre-group-lutg",
+          "name": "Theatre Group: LUTG",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-16",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/theatregroup/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15316"
+        },
+        {
+          "id": "la1tv",
+          "name": "LA1TV",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-17",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/la1tv/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15230"
+        },
+        {
+          "id": "ballroom-dancing",
+          "name": "Ballroom Dancing",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-18",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lu.bds/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15295"
+        },
+        {
+          "id": "scan",
+          "name": "SCAN",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-19",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/scanlancaster/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15191"
+        },
+        {
+          "id": "bailrigg-fm",
+          "name": "Bailrigg FM",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-20",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/bailrigg_fm/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15173"
+        },
+        {
+          "id": "dance-ludans",
+          "name": "Dance: LUDanS",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-21",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/ludansuk/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15362"
+        },
+        {
+          "id": "folk",
+          "name": "Folk",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-22",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancasterfolksociety/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15333"
+        },
+        {
+          "id": "amateur-music-performing-luamps",
+          "name": "Amateur Music Performing: LUAMPS",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-23",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/l.u.sing/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15178"
+        },
+        {
+          "id": "film",
+          "name": "Film",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-14",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lu_filmsoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15378"
+        },
+        {
+          "id": "up-north-arts",
+          "name": "UP North Arts",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-13",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/upnorthartsuna/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15386"
+        },
+        {
+          "id": "fashion",
+          "name": "ISSUE Fashion",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-12",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lufashionsoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15238"
+        },
+        {
+          "id": "entrepreneurs",
+          "name": "Entrepreneurs",
+          "category": "Find Your Future",
+          "tableId": "gh-11",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lu.entrepreneurshipsoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15359"
+        },
+        {
+          "id": "junior-lawyers-against-poverty",
+          "name": "Junior Lawyers Against Poverty",
+          "category": "Find Your Cause",
+          "tableId": "gh-10",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancaster_jlap/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15180"
+        },
+        {
+          "id": "accounting",
+          "name": "Accounting",
+          "category": "Find Your Future",
+          "tableId": "gh-09",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/luacsoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15182"
+        },
+        {
+          "id": "women-in-business",
+          "name": "Women in Business",
+          "category": "Find Your Future",
+          "tableId": "gh-08",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/luwomeninbusiness/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15363"
+        },
+        {
+          "id": "economics-finance",
+          "name": "Economics & Finance",
+          "category": "Find Your Future",
+          "tableId": "gh-07",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lueconomicssociety/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15375"
+        },
+        {
+          "id": "cricket-women-s-club",
+          "name": "Cricket (Women's) Club",
+          "category": "Find Your Team",
+          "tableId": "gh-45",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15261"
+        },
+        {
+          "id": "rugby-union-women-s-club",
+          "name": "Rugby Union (Women's) Club",
+          "category": "Find Your Team",
+          "tableId": "gh-73",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15199"
+        },
+        {
+          "id": "rugby-league-men-s-club",
+          "name": "Rugby League (Men's) Club",
+          "category": "Find Your Team",
+          "tableId": "gh-24",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15203"
+        },
+        {
+          "id": "american-football-club",
+          "name": "American Football Club",
+          "category": "Find Your Team",
+          "tableId": "gh-25",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15163"
+        },
+        {
+          "id": "football-women-s-club",
+          "name": "Football (Women's) Club",
+          "category": "Find Your Team",
+          "tableId": "gh-26",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15283"
+        },
+        {
+          "id": "basketball-men-s-club",
+          "name": "Basketball (Men's) Club",
+          "category": "Find Your Team",
+          "tableId": "gh-27",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15310"
+        },
+        {
+          "id": "volleyball-club",
+          "name": "Volleyball Club",
+          "category": "Find Your Team",
+          "tableId": "gh-28",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15371"
+        },
+        {
+          "id": "badminton-society",
+          "name": "Badminton Society",
+          "category": "Find Your Team",
+          "tableId": "gh-29",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15321"
+        },
+        {
+          "id": "swimming-waterpolo-club",
+          "name": "Swimming & Waterpolo Club",
+          "category": "Find Your Team",
+          "tableId": "gh-30",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15192"
+        },
+        {
+          "id": "underwater-hockey-club",
+          "name": "Underwater Hockey Club",
+          "category": "Find Your Team",
+          "tableId": "gh-31",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15236"
+        },
+        {
+          "id": "snap-fitness",
+          "name": "Snap Fitness",
+          "category": "Commercial",
+          "tableId": "gh-06",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": ""
+        },
+        {
+          "id": "pro-wrestling",
+          "name": "Pro Wrestling",
+          "category": "Find Your Team",
+          "tableId": "gh-05",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancasterwrestlesoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15398"
+        },
+        {
+          "id": "snowsports-club",
+          "name": "Snowsports Club",
+          "category": "Find Your Team",
+          "tableId": "gh-03",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15391"
+        },
+        {
+          "id": "pool-snooker-club",
+          "name": "Pool & Snooker Club",
+          "category": "Find Your Team",
+          "tableId": "gh-02",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15186"
+        },
+        {
+          "id": "korfball-club",
+          "name": "Korfball Club",
+          "category": "Find Your Team",
+          "tableId": "gh-01",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15294"
+        },
+        {
+          "id": "board-and-tabletop-game-lubats",
+          "name": "Board and Tabletop Game: LUBATS",
+          "category": "Find Your Passion",
+          "tableId": "gh-63",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lubats_lancaster/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15219"
+        },
+        {
+          "id": "roleplaying-lurps",
+          "name": "Roleplaying: LURPS",
+          "category": "Find Your Passion",
+          "tableId": "gh-64",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/hellolurps/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15358"
+        },
+        {
+          "id": "book-club",
+          "name": "Book Club",
+          "category": "Find Your Passion",
+          "tableId": "gh-65",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancsbookclub/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15278"
+        },
+        {
+          "id": "baking",
+          "name": "Baking",
+          "category": "Find Your Passion",
+          "tableId": "gh-66",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lubakingsociety/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15272"
+        },
+        {
+          "id": "real-ale-and-cider",
+          "name": "Real Ale and Cider",
+          "category": "Find Your Passion",
+          "tableId": "gh-67",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lurealaleandcidersoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15228"
+        },
+        {
+          "id": "debating",
+          "name": "Debating",
+          "category": "Find Your Future",
+          "tableId": "gh-68",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancasterdebatingunion/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15243"
+        },
+        {
+          "id": "criminology",
+          "name": "Criminology",
+          "category": "Find Your Future",
+          "tableId": "gh-69",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lucrimsoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15239"
+        },
+        {
+          "id": "model-united-nations",
+          "name": "Model United Nations",
+          "category": "Find Your Future",
+          "tableId": "gh-70",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancastermodelun/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15171"
+        },
+        {
+          "id": "feminist",
+          "name": "Feminist",
+          "category": "Find Your Cause",
+          "tableId": "gh-60",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lufeministsociety/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15198"
+        },
+        {
+          "id": "femtech",
+          "name": "FemTech",
+          "category": "Find Your Future",
+          "tableId": "gh-59",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lufemtech/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15210"
+        },
+        {
+          "id": "medtech",
+          "name": "MedTech",
+          "category": "Find Your Future",
+          "tableId": "gh-58",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lumedtech/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15273"
+        },
+        {
+          "id": "lgbtq-forum",
+          "name": "LGBTQ+ Community",
+          "category": "Find Your Cause",
+          "tableId": "gh-57",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancasterlgbtq/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15212"
+        },
+        {
+          "id": "accessibility-forum",
+          "name": "Accessibility Community",
+          "category": "Find Your Cause",
+          "tableId": "gh-56",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15308"
+        },
+        {
+          "id": "student-action-for-refugees",
+          "name": "Student Action for Refugees (STAR)",
+          "category": "Find Your Cause",
+          "tableId": "gh-55",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancaster_star/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15290"
+        },
+        {
+          "id": "engineering",
+          "name": "Engineering",
+          "category": "Find Your Future",
+          "tableId": "gh-54",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/luengsoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15244"
+        },
+        {
+          "id": "natural-sciences",
+          "name": "Natural Sciences",
+          "category": "Find Your Future",
+          "tableId": "gh-53",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lu_natscisoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15297"
+        },
+        {
+          "id": "women-in-stem",
+          "name": "Women in STEM",
+          "category": "Find Your Future",
+          "tableId": "gh-42",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancsuni_wacsoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15322"
+        },
+        {
+          "id": "computer-science",
+          "name": "Computer Science",
+          "category": "Find Your Future",
+          "tableId": "gh-43",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lucompsoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15344"
+        },
+        {
+          "id": "lec",
+          "name": "LEC",
+          "category": "Find Your Future",
+          "tableId": "gh-44",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lec_soc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15209"
+        },
+        {
+          "id": "defying-dementia",
+          "name": "Defying Dementia",
+          "category": "Find Your Cause",
+          "tableId": "gh-46",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/defyingdementialu/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15291"
+        },
+        {
+          "id": "edible-campus",
+          "name": "Edible Campus",
+          "category": "Find Your Cause",
+          "tableId": "gh-47",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/ediblecampuslu/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15237"
+        },
+        {
+          "id": "climate-action",
+          "name": "Climate Action",
+          "category": "Find Your Cause",
+          "tableId": "gh-48",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/luclimateactionsociety/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15311"
+        },
+        {
+          "id": "hiking",
+          "name": "Hiking",
+          "category": "Find Your Passion",
+          "tableId": "gh-49",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancasterhikingclub/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15281"
+        },
+        {
+          "id": "mountaineering",
+          "name": "Mountaineering",
+          "category": "Find Your Passion",
+          "tableId": "gh-50",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancaster_lumc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15332"
+        },
+        {
+          "id": "parkour-tricking",
+          "name": "Parkour & Tricking",
+          "category": "Find Your Team",
+          "tableId": "gh-39",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lupatsparkour/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15268"
+        },
+        {
+          "id": "pole-fitness",
+          "name": "Pole Fitness",
+          "category": "Find Your Team",
+          "tableId": "gh-38",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lugotpole/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15269"
+        },
+        {
+          "id": "kickboxing-club",
+          "name": "Kickboxing Club",
+          "category": "Find Your Team",
+          "tableId": "gh-37",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15337"
+        },
+        {
+          "id": "wing-chun",
+          "name": "Wing Chun",
+          "category": "Find Your Team",
+          "tableId": "gh-36",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancasterwingchun/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15299"
+        },
+        {
+          "id": "taekwondo-club",
+          "name": "Taekwondo Club",
+          "category": "Find Your Team",
+          "tableId": "gh-35",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15195"
+        },
+        {
+          "id": "fitness",
+          "name": "Calisthenics",
+          "category": "Find Your Team",
+          "tableId": "gh-34",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lu_fitnesssociety/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15317"
+        },
+        {
+          "id": "student-scouts-and-guides-ssago",
+          "name": "Student Scouts And Guides: SSAGO",
+          "category": "Find Your Passion",
+          "tableId": "gh-33",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancasterssago/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15208"
+        },
+        {
+          "id": "scuba-divers",
+          "name": "Scuba Divers",
+          "category": "Find Your Passion",
+          "tableId": "gh-32",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/luscuba/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15262"
+        },
+        {
+          "id": "ballet",
+          "name": "Ballet",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-61",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lu.balletsociety/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15214"
+        },
+        {
+          "id": "salsa",
+          "name": "Salsa",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-41",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/salsasocietylancs/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15389"
+        },
+        {
+          "id": "swing-dance",
+          "name": "Swing Dance",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-40",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lusdance/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15233"
+        },
+        {
+          "id": "first-aid",
+          "name": "First Aid",
+          "category": "Find Your Cause",
+          "tableId": "gh-71",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancasterfirstaid/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15309"
+        },
+        {
+          "id": "cartmel",
+          "name": "Cartmel College",
+          "category": "University",
+          "instagramUrl": "",
+          "tableId": "gh-72",
+          "featured": false,
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15226"
+        },
+        {
+          "id": "speleological",
+          "name": "Speleological",
+          "category": "Find Your Passion",
+          "tableId": "gh-51",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/luss_caving/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15206"
+        },
+        {
+          "id": "canoe-club",
+          "name": "Canoe Club",
+          "category": "Find Your Team",
+          "tableId": "gh-52",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15255"
+        },
+        {
+          "id": "acapella",
+          "name": "Acapella",
+          "category": "Find Your Creative Side",
+          "tableId": "gh-74",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lu.acappellasoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15298"
+        },
+        {
+          "id": "sport-lancaster",
+          "name": "Sport Lancaster",
+          "category": "University",
+          "tableId": "lf-02",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": ""
+        },
+        {
+          "id": "latin-america",
+          "name": "Latin America",
+          "category": "Find Your Community",
+          "tableId": "nt-14",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/latinamerican_society/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15360"
+        },
+        {
+          "id": "tamil-mallu",
+          "name": "Tamil & Mallu",
+          "category": "Find Your Community",
+          "tableId": "nt-15",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancstamilandmallusoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15245"
+        },
+        {
+          "id": "islamic",
+          "name": "Islamic",
+          "category": "Find Your Community",
+          "tableId": "nt-16",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancsisoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15161"
+        },
+        {
+          "id": "catholic",
+          "name": "Catholic",
+          "category": "Find Your Community",
+          "tableId": "nt-17",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancathsoc/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15166"
+        },
+        {
+          "id": "christian-union",
+          "name": "Christian Union",
+          "category": "Find Your Community",
+          "tableId": "nt-18",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancscu/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15374"
+        },
+        {
+          "id": "balkan-eastern-european",
+          "name": "Balkan & Eastern European",
+          "category": "Find Your Community",
+          "tableId": "nt-13",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancsbees/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15338"
+        },
+        {
+          "id": "russian-speaking",
+          "name": "Russian Speaking",
+          "category": "Find Your Community",
+          "tableId": "nt-12",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/rss_lancasteruni/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15221"
+        },
+        {
+          "id": "taiwanese",
+          "name": "Taiwanese",
+          "category": "Find Your Community",
+          "instagramUrl": "",
+          "tableId": "nt-11",
+          "featured": false,
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15334"
+        },
+        {
+          "id": "arab",
+          "name": "Arab",
+          "category": "Find Your Community",
+          "tableId": "nt-10",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/luarabsociety/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15284"
+        },
+        {
+          "id": "liberal-democrats",
+          "name": "Liberal Democrats",
+          "category": "Find Your Cause",
+          "tableId": "nt-09",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lulibdems/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15346"
+        },
+        {
+          "id": "politics",
+          "name": "Politics",
+          "category": "Find Your Future",
+          "tableId": "nt-08",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lupolisociety/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15267"
+        },
+        {
+          "id": "conservative",
+          "name": "Conservative",
+          "category": "Find Your Cause",
+          "tableId": "nt-07",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lanunicons/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15185"
+        },
+        {
+          "id": "young-greens",
+          "name": "Young Greens",
+          "category": "Find Your Cause",
+          "tableId": "nt-06",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/luyounggreens/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15194"
+        },
+        {
+          "id": "communists",
+          "name": "Communists",
+          "category": "Find Your Cause",
+          "tableId": "nt-05",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancaster.communists/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15205"
+        },
+        {
+          "id": "magic-and-circus",
+          "name": "Magic and Circus",
+          "category": "Find Your Creative Side",
+          "tableId": "nt-04",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15351"
+        },
+        {
+          "id": "motorsport",
+          "name": "Motorsport",
+          "category": "Find Your Passion",
+          "tableId": "nt-03",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancastermotorsport/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15235"
+        },
+        {
+          "id": "living-history",
+          "name": "Living History",
+          "category": "Find Your Passion",
+          "tableId": "nt-02",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lulivinghistorysociety/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15167"
+        },
+        {
+          "id": "lego",
+          "name": "Lego",
+          "category": "Find Your Passion",
+          "tableId": "nt-01",
+          "featured": false,
+          "instagramUrl": "https://www.instagram.com/lancasterlego/",
+          "rubricUrl": "https://lusu.hellorubric.com/?s=15402"
+        },
+        {
+          "id": "the-sugarhouse",
+          "name": "The Sugarhouse",
+          "category": "LUSU",
+          "tableId": "nt-21",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": ""
+        },
+        {
+          "id": "nw",
+          "name": "North West Ambulance Service",
+          "category": "Find Your Cause",
+          "instagramUrl": "",
+          "tableId": "nt-22",
+          "featured": false,
+          "rubricUrl": ""
+        },
+        {
+          "id": "wellbeing",
+          "name": "Wellbeing Partnership",
+          "category": "University",
+          "instagramUrl": "",
+          "tableId": "nt-23",
+          "featured": false,
+          "rubricUrl": ""
+        },
+        {
+          "id": "university-of-law",
+          "name": "University of Law",
+          "category": "University",
+          "tableId": "nt-26",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": ""
+        },
+        {
+          "id": "gk-telecom",
+          "name": "GK Telecom",
+          "category": "Commercial",
+          "tableId": "nt-24",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": ""
+        },
+        {
+          "id": "the-woodland-trust",
+          "name": "The Woodland Trust",
+          "category": "Commercial",
+          "tableId": "nt-25",
+          "featured": false,
+          "instagramUrl": "",
+          "rubricUrl": ""
+        }
+      ]
+    }
+  ]
+}
